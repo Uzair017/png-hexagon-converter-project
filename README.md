@@ -65,3 +65,12 @@ This will run the test cases for the different parts of the project.
 
 # GitHub Actions
 I have used github Actions to automatically run the tests when code is pushed to the repository or a pull request is created.
+
+
+# Project Status (29 November 2026)
+The project implementation is complete and all 15 local tests are passing. I have also tested the CLI and Marimo interface successfully.
+
+The GitHub Actions workflow has been added, but I have not been able to verify its execution because my GitHub account is currently locked due to a billing-related issue. I have contacted GitHub Support about this and hope to get it resolved soon so that the workflow can run successfully.
+
+# Sample Image
+The following PNG image was used as a sample input for testing the converter. (examples/sample-image.png)
