@@ -41,9 +41,8 @@ def _(convert, file_picker):
 
         os.remove("input.png")
 
-        message = "successfully converted! svg saved in `output images/result.svg`."
+        print("successfully converted! svg saved in `output images/result.svg`.")
 
-    print(message)
     return
 
 
